@@ -1,0 +1,5 @@
+config,precision,recall,f1,pairs_found,time_s
+brute_force_exact,1.0,1.0,1.0,3,0.11295940000127302
+minhash_only,1.0,1.0,1.0,3,0.2896443999998155
+lsh_verified,1.0,1.0,1.0,3,0.1052514999973937
+lsh_raw,0.6,1.0,0.7499999999999999,5,0.1052514999973937
